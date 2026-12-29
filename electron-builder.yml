@@ -1,0 +1,25 @@
+appId: local.sheep-herd-pet
+productName: 羊群桌宠
+electronVersion: 46.0.0-beta.7
+asar: true
+npmRebuild: false
+nodeGypRebuild: false
+buildDependenciesFromSource: false
+directories:
+  output: dist
+  buildResources: build
+files:
+  - package.json
+  - src/**/*
+  - assets/**/*
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: SheepHerdPet-${version}-portable.${ext}
+portable:
+  artifactName: SheepHerdPet-${version}-portable.${ext}
+  unpackDirName: SheepHerdPet
+  requestExecutionLevel: user
