@@ -27,6 +27,7 @@
   3. 用户主目录 `node_modules\electron\cli.js`
   4. `%APPDATA%\npm\node_modules\electron\cli.js`
   5. 都找不到时回退到 `npx electron`
+- 双击exe运行需要等待10-30秒
 
 ## 目录结构
 
