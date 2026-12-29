@@ -1,5 +1,5 @@
 # 羊群桌宠（Sheep Herd Pet）
-[![Uploading image.png…]()](https://github.com/Novennis/LambDesktopPet/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-29%20200938.png)
+![羊群桌宠截图](https://raw.githubusercontent.com/Novennis/LambDesktopPet/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-29%20200938.png)
 
 一个用 Electron 实现的桌面宠物：在透明、点击穿透、始终置顶的覆盖层上，一群手绘的小绵羊在桌面四处散步。每只羊都按自己的节奏独立行动，数量、大小、速度、颜色和活动范围都可以从托盘菜单随时修改。
 
